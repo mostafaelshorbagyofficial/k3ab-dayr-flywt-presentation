@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #101827;
+  --navy-deep: #0b111e;
+  --charcoal: #171a20;
+  --warm-white: #f7f5f0;
+  --sand: #efeae0;
+  --muted-gray: #a5aab3;
+  --accent-orange: #f28c28;
+  --accent-gold: #d4af37;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  html[dir='rtl'] {
+    font-family: 'Alexandria', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html[dir='rtl'] h1,
+  html[dir='rtl'] h2,
+  html[dir='rtl'] h3,
+  html[dir='rtl'] .font-display {
+    font-family: 'Alexandria', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.bg-editorial-grid-dark {
+  background-color: #101827;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-editorial-grid-light {
+  background-color: #f7f5f0;
+  background-image:
+    linear-gradient(to right, rgba(16, 24, 39, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 24, 39, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle custom scrollbar inside scrollable slide containers on smaller screens */
+.slide-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.slide-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.slide-scroll::-webkit-scrollbar-thumb {
+  background: rgba(242, 140, 40, 0.35);
+  border-radius: 9999px;
+}
